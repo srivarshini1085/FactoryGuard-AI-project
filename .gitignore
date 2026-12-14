@@ -1,7 +1,17 @@
-﻿__pycache__/
+﻿# Python
+__pycache__/
 *.py[cod]
-.env
 .venv/
 venv/
+
+# Environment files
+.env
+.env.local
+*.local
+
+# Frontend
 node_modules/
 dist/
+
+# System files
+.DS_Store
