@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FactoryGuard AI - Production Scaling Path</title>
+  <style>
+    :root { color-scheme: dark; font-family: "Segoe UI", Arial, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; color: #edf5f4; background: #07131c; }
+    main { width: min(100vw, 160vh); min-height: min(56.25vw, 90vh); padding: 7% 8%; display: flex; flex-direction: column; justify-content: center; background: radial-gradient(ellipse at 100% 0, #16433e 0, transparent 40%), #091923; border: 1px solid #203641; }
+    .eyebrow { color: #54d6bd; letter-spacing: .18em; font: 600 12px "Consolas", monospace; }
+    h1 { margin: 14px 0 10px; font-size: clamp(32px, 4vw, 62px); letter-spacing: -.04em; }
+    .sub { margin: 0; color: #9bafb4; font-size: clamp(15px, 1.5vw, 22px); }
+    .flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin: 8% 0 5%; }
+    article { position: relative; min-height: 160px; padding: 23px; border: 1px solid #28414b; border-radius: 10px; background: #0d2029; }
+    article:not(:last-child)::after { content: "→"; position: absolute; right: -17px; top: 50%; transform: translate(50%, -50%); color: #54d6bd; font-size: 22px; z-index: 1; }
+    .num { color: #54d6bd; font: 600 11px "Consolas", monospace; }
+    h2 { margin: 15px 0 7px; font-size: 23px; }
+    article p { margin: 0; color: #a5b7bc; font-size: 14px; line-height: 1.5; }
+    .not-built { display: inline-block; margin-top: 14px; padding: 5px 8px; border-radius: 3px; color: #ffd08b; background: #342918; font: 600 10px "Consolas", monospace; letter-spacing: .08em; }
+    footer { display: flex; justify-content: space-between; border-top: 1px solid #203641; padding-top: 18px; color: #82969d; font-size: 13px; }
+    footer strong { color: #f0bf70; }
+    @media (max-width: 700px) { main { min-height: 100vh; } .flow { grid-template-columns: 1fr 1fr; } article:not(:last-child)::after { display: none; } }
+    @media print { body { background: white; } main { width: 100vw; height: 56.25vw; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">FACTORYGUARD AI · DESIGNED, NOT BUILT</div>
+    <h1>Production Scaling Path</h1>
+    <p class="sub">A deliberate evolution from a local demonstration to resilient, governed operations.</p>
+    <section class="flow" aria-label="Future architecture stages">
+      <article><span class="num">01 / EVENT STREAM</span><h2>Kafka</h2><p>Ingest equipment telemetry and operational events at scale.</p><span class="not-built">FUTURE DESIGN</span></article>
+      <article><span class="num">02 / WORKFLOW</span><h2>Temporal</h2><p>Orchestrate durable alert, review, and escalation workflows.</p><span class="not-built">FUTURE DESIGN</span></article>
+      <article><span class="num">03 / MODEL LIFECYCLE</span><h2>MLflow</h2><p>Track experiments, model artifacts, and promotion decisions.</p><span class="not-built">FUTURE DESIGN</span></article>
+      <article><span class="num">04 / DEPLOYMENT</span><h2>Kubernetes</h2><p>Deploy and scale isolated services with health-aware operations.</p><span class="not-built">FUTURE DESIGN</span></article>
+    </section>
+    <footer><span><strong>Today:</strong> local FastAPI + React demo, synthetic examples, transparent rules</span><span>No production integrations are implemented</span></footer>
+  </main>
+</body>
+</html>
+
