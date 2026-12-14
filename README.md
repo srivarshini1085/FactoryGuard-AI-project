@@ -1,4 +1,6 @@
+<<<<<<< HEAD
 # FactoryGuard AI
+<<<<<<< HEAD
 
 Rule-based factory disruption-risk engine with synthetic data.
 
@@ -41,3 +43,8 @@ py machine_lookup.py
 Available detail choices include `all`, `machine`, `risk`, `factors`,
 `actions`, `impact`, `explanation`, `confidence`, or a field name such as
 `temperature`, `vibration`, `downtime_hours`, or `risk_score`.
+=======
+=======
+﻿# FactoryGuard AI Project
+>>>>>>> origin/backnd
+>>>>>>> origin/main

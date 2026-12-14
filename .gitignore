@@ -1,5 +1,24 @@
+<<<<<<< HEAD
+=======
+﻿# Python
+>>>>>>> origin/main
 __pycache__/
 *.py[cod]
 .venv/
 venv/
+<<<<<<< HEAD
 .env
+=======
+
+# Environment files
+.env
+.env.local
+*.local
+
+# Frontend
+node_modules/
+dist/
+
+# System files
+.DS_Store
+>>>>>>> origin/main
